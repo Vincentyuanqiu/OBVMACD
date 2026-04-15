@@ -1,0 +1,2 @@
+# OBVMACD
+OBVMACD Indicator on QQQ
